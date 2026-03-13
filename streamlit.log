@@ -1,0 +1,187 @@
+2026-03-09 21:27:12.459 "ui.hideSidebarNav" is not a valid config option. If you previously had this config option set, it may have been removed.
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8501
+  Network URL: http://192.168.0.102:8501
+  External URL: http://49.206.119.200:8501
+
+  For better performance, install the Watchdog module:
+
+  $ xcode-select --install
+  $ pip install watchdog
+            
+2026-03-09 21:31:30.716 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+/Users/nitheeswaran/Downloads/attendr/views/staff_portal.py:312: FutureWarning: Styler.applymap has been deprecated. Use Styler.map instead.
+  st.dataframe(df.style.applymap(color_status, subset=['Status']),
+2026-03-09 21:32:04.623 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+/Users/nitheeswaran/Downloads/attendr/views/staff_portal.py:312: FutureWarning: Styler.applymap has been deprecated. Use Styler.map instead.
+  st.dataframe(df.style.applymap(color_status, subset=['Status']),
+2026-03-09 21:38:18.545 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+/Users/nitheeswaran/Downloads/attendr/views/staff_portal.py:312: FutureWarning: Styler.applymap has been deprecated. Use Styler.map instead.
+  st.dataframe(df.style.applymap(color_status, subset=['Status']),
+2026-03-09 21:39:09.976 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+/Users/nitheeswaran/Downloads/attendr/views/staff_portal.py:312: FutureWarning: Styler.applymap has been deprecated. Use Styler.map instead.
+  st.dataframe(df.style.applymap(color_status, subset=['Status']),
+2026-03-09 21:39:13.688 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-03-09 21:40:45.778 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-03-09 21:40:48.454 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-03-09 21:44:47.242 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-03-09 21:44:53.274 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+[31m──[0m[31m────────────────────────[0m[31m [0m[1;31mTraceback [0m[1;2;31m(most recent call last)[0m[31m [0m[31m─────────────────────────[0m[31m──[0m
+[31m [0m [2m/Users/nitheeswaran/.pyenv/versions/3.11.9/lib/python3.11/site-packages/streamlit/ru[0m [31m [0m
+[31m [0m [2mntime/scriptrunner/[0m[1mexec_code.py[0m:129 in exec_func_with_error_handling                 [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m [2m/Users/nitheeswaran/.pyenv/versions/3.11.9/lib/python3.11/site-packages/streamlit/ru[0m [31m [0m
+[31m [0m [2mntime/scriptrunner/[0m[1mscript_runner.py[0m:689 in code_to_exec                              [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m [2m/Users/nitheeswaran/Downloads/attendr/[0m[1mapp.py[0m:394 in <module>                         [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m   [2m391 [0m                                                                               [31m [0m
+[31m [0m   [2m392 [0m[94mif[0m [91m__name__[0m == [33m'[0m[33m__main__[0m[33m'[0m:                                                     [31m [0m
+[31m [0m   [2m393 [0m[2m│   [0mmain()                                                                     [31m [0m
+[31m [0m [31m❱ [0m394                                                                                [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m [2m/Users/nitheeswaran/Downloads/attendr/[0m[1mapp.py[0m:389 in main                             [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m   [2m386 [0m[2m│   │   [0m[94melif[0m page == [33m'[0m[33mleave[0m[33m'[0m: student.page_apply_leave()                       [31m [0m
+[31m [0m   [2m387 [0m[2m│   │   [0m[94melif[0m page == [33m'[0m[33mstatus[0m[33m'[0m: student.page_leave_status()                     [31m [0m
+[31m [0m   [2m388 [0m[2m│   │   [0m[94melif[0m page == [33m'[0m[33mtimetable[0m[33m'[0m: student.page_timetable()                     [31m [0m
+[31m [0m [31m❱ [0m389 [2m│   │   [0m[94melse[0m: st.error([33m"[0m[33mPage not found[0m[1;4;33m in stack.[0m[1;4;33m"[0m[1;4m)[0m                             [31m [0m
+[31m [0m   [2m390 [0m                                                                               [31m [0m
+[31m [0m   [2m391 [0m                                                                               [31m [0m
+[31m [0m   [2m392 [0m[94mif[0m [91m__name__[0m == [33m'[0m[33m__main__[0m[33m'[0m:                                                     [31m [0m
+[31m────────────────────────────────────────────────────────────────────────────────────────[0m
+[1;91mAttributeError: [0mmodule [32m'views.student_portal'[0m has no attribute [32m'page_announcements'[0m
+[31m──[0m[31m────────────────────────[0m[31m [0m[1;31mTraceback [0m[1;2;31m(most recent call last)[0m[31m [0m[31m─────────────────────────[0m[31m──[0m
+[31m [0m [2m/Users/nitheeswaran/.pyenv/versions/3.11.9/lib/python3.11/site-packages/streamlit/ru[0m [31m [0m
+[31m [0m [2mntime/scriptrunner/[0m[1mexec_code.py[0m:129 in exec_func_with_error_handling                 [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m [2m/Users/nitheeswaran/.pyenv/versions/3.11.9/lib/python3.11/site-packages/streamlit/ru[0m [31m [0m
+[31m [0m [2mntime/scriptrunner/[0m[1mscript_runner.py[0m:689 in code_to_exec                              [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m [2m/Users/nitheeswaran/Downloads/attendr/[0m[1mapp.py[0m:394 in <module>                         [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m   [2m391 [0m                                                                               [31m [0m
+[31m [0m   [2m392 [0m                                                                               [31m [0m
+[31m [0m   [2m393 [0m[94mif[0m [91m__name__[0m == [33m'[0m[33m__main__[0m[33m'[0m:                                                     [31m [0m
+[31m [0m [31m❱ [0m394 [2m│   [0m[1;4mmain()[0m                                                                     [31m [0m
+[31m [0m   [2m395 [0m                                                                               [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m [2m/Users/nitheeswaran/Downloads/attendr/[0m[1mapp.py[0m:389 in main                             [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m   [2m386 [0m[2m│   │   [0m[94melif[0m page == [33m'[0m[33mleave[0m[33m'[0m: student.page_apply_leave()                       [31m [0m
+[31m [0m   [2m387 [0m[2m│   │   [0m[94melif[0m page == [33m'[0m[33mstatus[0m[33m'[0m: student.page_leave_status()                     [31m [0m
+[31m [0m   [2m388 [0m[2m│   │   [0m[94melif[0m page == [33m'[0m[33mtimetable[0m[33m'[0m: student.page_timetable()                     [31m [0m
+[31m [0m [31m❱ [0m389 [2m│   │   [0m[94melif[0m page == [33m'[0m[33mannouncements[0m[33m'[0m: [1;4mstudent.page_announcements[0m()             [31m [0m
+[31m [0m   [2m390 [0m[2m│   │   [0m[94melse[0m: st.error([33m"[0m[33mPage not found in stack.[0m[33m"[0m)                             [31m [0m
+[31m [0m   [2m391 [0m                                                                               [31m [0m
+[31m [0m   [2m392 [0m                                                                               [31m [0m
+[31m────────────────────────────────────────────────────────────────────────────────────────[0m
+[1;91mAttributeError: [0mmodule [32m'views.student_portal'[0m has no attribute [32m'page_announcements'[0m
+OpenCV: not authorized to capture video (status 0), requesting...
+OpenCV: can not spin main run loop from other thread, set OPENCV_AVFOUNDATION_SKIP_AUTH=1 to disable authorization request and perform it in your application.
+OpenCV: camera failed to properly initialize!
+Error: Could not open camera.
+Starting live attendance for 15 seconds. Press 'Q' to stop early.
+[31m──[0m[31m────────────────────────[0m[31m [0m[1;31mTraceback [0m[1;2;31m(most recent call last)[0m[31m [0m[31m─────────────────────────[0m[31m──[0m
+[31m [0m [2m/Users/nitheeswaran/.pyenv/versions/3.11.9/lib/python3.11/site-packages/streamlit/ru[0m [31m [0m
+[31m [0m [2mntime/scriptrunner/[0m[1mexec_code.py[0m:129 in exec_func_with_error_handling                 [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m [2m/Users/nitheeswaran/.pyenv/versions/3.11.9/lib/python3.11/site-packages/streamlit/ru[0m [31m [0m
+[31m [0m [2mntime/scriptrunner/[0m[1mscript_runner.py[0m:689 in code_to_exec                              [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m [2m/Users/nitheeswaran/Downloads/attendr/[0m[1mapp.py[0m:394 in <module>                         [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m   [2m391 [0m                                                                               [31m [0m
+[31m [0m   [2m392 [0m                                                                               [31m [0m
+[31m [0m   [2m393 [0m[94mif[0m [91m__name__[0m == [33m'[0m[33m__main__[0m[33m'[0m:                                                     [31m [0m
+[31m [0m [31m❱ [0m394 [2m│   [0m[1;4mmain()[0m                                                                     [31m [0m
+[31m [0m   [2m395 [0m                                                                               [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m [2m/Users/nitheeswaran/Downloads/attendr/[0m[1mapp.py[0m:373 in main                             [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m   [2m370 [0m[2m│   [0m[94melif[0m user[[33m'[0m[33mrole[0m[33m'[0m] == [33m'[0m[33mstaff[0m[33m'[0m:                                              [31m [0m
+[31m [0m   [2m371 [0m[2m│   │   [0m[94mimport[0m[90m [0m[4;96mviews[0m[4;96m.[0m[4;96mstaff_portal[0m[90m [0m[94mas[0m[90m [0m[4;96mstaff[0m                                     [31m [0m
+[31m [0m   [2m372 [0m[2m│   │   [0m[94mif[0m page == [33m'[0m[33mdashboard[0m[33m'[0m: staff.page_dashboard()                         [31m [0m
+[31m [0m [31m❱ [0m373 [2m│   │   [0m[94melif[0m page == [33m'[0m[33mattendance[0m[33m'[0m: [1;4mstaff.page_take_attendance()[0m                [31m [0m
+[31m [0m   [2m374 [0m[2m│   │   [0m[94melif[0m page == [33m'[0m[33mhistory[0m[33m'[0m: staff.page_history()                           [31m [0m
+[31m [0m   [2m375 [0m[2m│   │   [0m[94melif[0m page == [33m'[0m[33mstudents[0m[33m'[0m: staff.page_students()                         [31m [0m
+[31m [0m   [2m376 [0m[2m│   │   [0m[94melif[0m page == [33m'[0m[33mtimetable[0m[33m'[0m: staff.page_timetable()                       [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m [2m/Users/nitheeswaran/Downloads/attendr/views/[0m[1mstaff_portal.py[0m:149 in                   [31m [0m
+[31m [0m page_take_attendance                                                                 [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m   [2m146 [0m[2m│   │   │   │   [0mst.info([33m"[0m[33mLive camera window opened! Please look for the popup.[0m [31m [0m
+[31m [0m   [2m147 [0m[2m│   │   │   │   [0m                                                               [31m [0m
+[31m [0m   [2m148 [0m[2m│   │   │   │   [0m[2m# Run the blocking OpenCV camera capture pop-up natively[0m       [31m [0m
+[31m [0m [31m❱ [0m149 [2m│   │   │   │   [0mlive_counts = [1;4mrun_live_attendance_session(dept_encodings, dura[0m [31m [0m
+[31m [0m   [2m150 [0m[2m│   │   │   │   [0m                                                               [31m [0m
+[31m [0m   [2m151 [0m[2m│   │   │   │   [0m[2m# Merge current live_counts into the session state[0m             [31m [0m
+[31m [0m   [2m152 [0m[2m│   │   │   │   [0m[94mfor[0m r_num, detects [95min[0m live_counts.items():                     [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m [2m/Users/nitheeswaran/Downloads/attendr/core/[0m[1mface_engine.py[0m:143 in                     [31m [0m
+[31m [0m run_live_attendance_session                                                          [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m   [2m140 [0m[2m│   │   [0mcv2.putText(frame, [33mf[0m[33m"[0m[33mTime left: [0m[33m{[0mremaining[33m}[0m[33ms | Press [0m[33m'[0m[33mQ[0m[33m'[0m[33m to Stop[0m[33m"[0m, ([94m10[0m [31m [0m
+[31m [0m   [2m141 [0m[2m│   │   │   │   │   [0mcv2.FONT_HERSHEY_SIMPLEX, [94m0.7[0m, ([94m0[0m, [94m255[0m, [94m255[0m), [94m2[0m)           [31m [0m
+[31m [0m   [2m142 [0m[2m│   │   [0m                                                                       [31m [0m
+[31m [0m [31m❱ [0m143 [2m│   │   [0m[1;4mcv2.imshow([0m[1;4;33m'[0m[1;4;33mLive Attendance Tracking[0m[1;4;33m'[0m[1;4m, frame)[0m                          [31m [0m
+[31m [0m   [2m144 [0m[2m│   │   [0m                                                                       [31m [0m
+[31m [0m   [2m145 [0m[2m│   │   [0m[94mif[0m cv2.waitKey([94m1[0m) & [94m0xFF[0m == [96mord[0m([33m'[0m[33mq[0m[33m'[0m) [95mor[0m elapsed >= duration_seconds:   [31m [0m
+[31m [0m   [2m146 [0m[2m│   │   │   [0m[94mbreak[0m                                                              [31m [0m
+[31m────────────────────────────────────────────────────────────────────────────────────────[0m
+[1;91merror: [0mUnknown C++ exception from OpenCV code
+/Users/nitheeswaran/Downloads/attendr/views/staff_portal.py:312: FutureWarning: Styler.applymap has been deprecated. Use Styler.map instead.
+  st.dataframe(df.style.applymap(color_status, subset=['Status']),
+2026-03-09 21:50:05.667 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-03-09 21:50:10.709 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-03-09 21:50:13.742 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
